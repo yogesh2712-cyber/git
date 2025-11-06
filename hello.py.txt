@@ -1,2 +1,11 @@
 def show():
-print("hello")
+print("hello world")
+
+
+# add a 2 variable
+a=20
+b=30
+print("sum of two number",a+b)
+
+def ca(r):
+         return r*c*5
